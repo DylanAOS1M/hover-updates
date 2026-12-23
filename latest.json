@@ -1,0 +1,11 @@
+{
+  "version": "0.9.7",
+  "notes": "",
+  "pub_date": "2026-12-23T08:30:41.105Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0VTNS9LM1g3WEpFdlNHMUxaMVhCZ09kbVYrZzBUdHcwZi9JY2lZaEE2ZmE1VE9pZi9xbnJ5aXhVWXQvUTNPNGdBT09yL3FJN2RhUG5CeTEwdzFhUTM5TGxBMllPc0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE0MTMzCWZpbGU6SG92ZXJfMC45LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS43Ck1pclh5L3ZkK3VkOGo5dm5yQkxUd09HV25qR2xlZEROSmQ1MW5samw4WmV5REhWSFZLNDJmWUxWL1p2VWtaT1lLTzdOM2JGM25CRVZEbk9QellrVEJRPT0K",
+      "url": "https://raw.githubusercontent.com/DylanAOS1M/hover-updates/main/Hover_0.9.7_x64-setup.exe"
+    }
+  }
+}
