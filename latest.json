@@ -1,11 +1,11 @@
 {
-  "version": "0.9.7",
+  "version": "0.9.8",
   "notes": "",
-  "pub_date": "2026-12-23T08:30:41.105Z",
+  "pub_date": "2026-12-23T09:39:07.504Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0VTNS9LM1g3WEpFdlNHMUxaMVhCZ09kbVYrZzBUdHcwZi9JY2lZaEE2ZmE1VE9pZi9xbnJ5aXhVWXQvUTNPNGdBT09yL3FJN2RhUG5CeTEwdzFhUTM5TGxBMllPc0FvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE0MTMzCWZpbGU6SG92ZXJfMC45LjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS43Ck1pclh5L3ZkK3VkOGo5dm5yQkxUd09HV25qR2xlZEROSmQ1MW5samw4WmV5REhWSFZLNDJmWUxWL1p2VWtaT1lLTzdOM2JGM25CRVZEbk9QellrVEJRPT0K",
-      "url": "https://raw.githubusercontent.com/DylanAOS1M/hover-updates/main/Hover_0.9.7_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSa0VTNS9LM1g3WEpNMVRJalJyb2U3ZnNOOWVSVzQ4MThIN1I1MlNpbU5SVjZrNzFqRFBIdVJTcHd2Y0FkMmlZanErOHFCTEU1eTBSRlQxaEI3UGxGSnIvcGJpdEJGWWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDE3Nzc4CWZpbGU6SG92ZXJfMC45LjhfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuOS44ClRmV1RJSkpUMytVbFJJV0J5bndGenZhbzZ2aHZ0cjZocVIvN25IZGZhZzVjNURDNk8zand2VkZ1K2phdVNBWmpIL1RNWTVwRkF6SmVNek9kRkRldkNRPT0K",
+      "url": "https://raw.githubusercontent.com/DylanAOS1M/hover-updates/main/Hover_0.9.8_x64-setup.exe"
     }
   }
 }
